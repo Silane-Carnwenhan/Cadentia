@@ -1,0 +1,66 @@
+Cadentia 利用許諾（暫定版 Ver0.1 / 2026-12-03）
+Cadentia License (Provisional, Ver0.1 / 2026-12-03)
+
+Copyright (c) 2026 Silane-Carnwenhan. All rights reserved.
+
+====================================================================
+日本語
+====================================================================
+本書は、Cadentia の本体および作者が作成した公式モジュール（以下「本ソフトウェア」）の
+作者が権利を持つ部分についての利用条件です。第三者の部品・モデルには、それぞれのライセンスが適用されます
+（THIRD_PARTY_NOTICES.txt、および各モジュールのライセンス同意画面を参照してください）。
+
+1. 利用
+   個人・法人を問わず、本ソフトウェアを無料で利用できます。寄付は任意であり、寄付の有無で機能は変わりません。
+
+2. 生成物
+   本ソフトウェアとしては、生成・加工した音声の利用（商用を含む）を制限しません。
+   ただし、使用したモデルのライセンス、入力した素材の権利、適用される法令に従ってください。
+   本ソフトウェアは、生成物の著作権の帰属や、第三者の権利を侵害しないことを保証しません。
+
+3. 再配布
+   本ソフトウェアのインストーラー・プログラムの再配布、販売、改変版の配布はできません。
+   入手は公式の配布ページ（https://github.com/Silane-Carnwenhan/Cadentia）からお願いします。
+   公式の配布ページへのリンクの紹介は自由です。
+
+4. モジュールの開発
+   公開されている仕組みに従って独自のモジュールを作り、配布・販売することは自由です。
+   独自モジュールの内容と、その利用に関する責任は、そのモジュールの開発者と利用者にあります。
+
+5. 無保証
+   本ソフトウェアは現状のまま提供されます。作者は、本ソフトウェアの利用によって生じた損害について、
+   法令で認められる範囲で責任を負いません。
+
+6. 本書の変更
+   本書は暫定版です。今後の版で条件を変更することがあります。変更後の条件は、変更後に公開された版から適用されます。
+
+====================================================================
+English
+====================================================================
+This document sets out the terms for the parts of Cadentia's Core and the author's official modules
+("the Software") to which the author holds the rights. Third-party components and models are governed by their
+own licenses (see THIRD_PARTY_NOTICES.txt and each module's license consent screen).
+
+1. Use
+   Anyone, individual or organization, may use the Software free of charge. Donations are optional and do not unlock features.
+
+2. Output
+   The Software itself does not restrict use (including commercial use) of audio you generate or edit.
+   You must comply with the licenses of the models used, the rights to your input material, and applicable law.
+   The Software makes no warranty regarding ownership of output or non-infringement of third-party rights.
+
+3. Redistribution
+   You may not redistribute, sell, or distribute modified versions of the Software's installers or programs.
+   Please obtain it from the official page (https://github.com/Silane-Carnwenhan/Cadentia). Linking to the official page is welcome.
+
+4. Module development
+   You are free to build, distribute, and sell your own modules using the published interfaces.
+   Responsibility for third-party modules lies with their developers and users.
+
+5. No warranty
+   The Software is provided "as is". To the extent permitted by law, the author is not liable for any damages arising from its use.
+
+6. Changes
+   This is a provisional version. Terms may change in future versions; changed terms apply to versions released after the change.
+
+In case of discrepancy between the Japanese and English versions, the Japanese version prevails.
