@@ -3,9 +3,9 @@
 **Windows で動く、ローカルの AI 音楽生成ハブ**
 Local AI music generation hub for Windows
 
-> 🚧 **近日公開 / Coming soon**
-> インストーラーは準備が整いしだい、このページの [Releases](../../releases) で公開します。
-> Installers will be published in [Releases](../../releases) when ready.
+> 🎉 **先行公開中 / Pre-release available**
+> インストーラーは [Releases](../../releases) からダウンロードできます。
+> Download the installers from [Releases](../../releases).
 
 ---
 
