@@ -1,41 +1,60 @@
-Cadentia THIRD_PARTY_NOTICES（暫定版 Ver0.1 / 2026-12-03）
+Cadentia THIRD_PARTY_NOTICES（暫定版 Ver0.2 / 2026-12-05）
 
-本体のインストーラー（Cadentia-Setup.exe）に含まれる主な第三者の部品と、そのライセンスです。
+Cadentia のインストーラーに含まれる主な第三者の部品と、そのライセンスです。
 正確な版は、各部品のリポジトリ内のロックファイル（uv.lock）に記録されています。完全な一覧は今後の版で掲載します。
-Main third-party components included in the Core installer (Cadentia-Setup.exe) and their licenses.
+Main third-party components included in Cadentia's installers and their licenses.
 Exact versions are recorded in each component's lock file (uv.lock). A complete list will be provided in a future version.
 
+対象のインストーラー / Installers covered:
+  Cadentia-Setup.exe（本体 / Core）, Cadentia-Convert-Setup.exe, Cadentia-YuE2-Setup.exe, Cadentia-MiniMax3-Setup.exe,
+  Cadentia-HeartMuLa-Setup.exe, Cadentia-Load-Setup.exe, Cadentia-Stem-Setup.exe, Cadentia-Lyrics-Setup.exe
+
 --------------------------------------------------------------------
-同梱している部品 / Bundled components
+すべてのインストーラーに共通 / Common to all installers
 --------------------------------------------------------------------
 Python 3.11 ............ Python Software Foundation License   https://docs.python.org/3/license.html
 PyInstaller（起動部分 / bootloader）... GPL-2.0 with the PyInstaller bootloader exception   https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt
-pywebview .............. BSD-3-Clause   https://github.com/r0x0r/pywebview/blob/master/LICENSE
-pythonnet .............. MIT            https://github.com/pythonnet/pythonnet/blob/master/LICENSE
 FastAPI ................ MIT            https://github.com/fastapi/fastapi/blob/master/LICENSE
 Starlette .............. BSD-3-Clause   https://github.com/encode/starlette/blob/master/LICENSE.md
 uvicorn ................ BSD-3-Clause   https://github.com/encode/uvicorn/blob/master/LICENSE.md
 pydantic ............... MIT            https://github.com/pydantic/pydantic/blob/main/LICENSE
 httpx .................. BSD-3-Clause   https://github.com/encode/httpx/blob/master/LICENSE.md
 psutil ................. BSD-3-Clause   https://github.com/giampaolo/psutil/blob/master/LICENSE
+
+本体のインストーラー / Core installer
+pywebview .............. BSD-3-Clause   https://github.com/r0x0r/pywebview/blob/master/LICENSE
+pythonnet .............. MIT            https://github.com/pythonnet/pythonnet/blob/master/LICENSE
 NumPy .................. BSD-3-Clause   https://github.com/numpy/numpy/blob/main/LICENSE.txt
 python-soundfile ....... BSD-3-Clause   https://github.com/bastibe/python-soundfile/blob/master/LICENSE
+python-soxr ............ LGPL-2.1-or-later（下記 / see below）
 uv（uv.exe）............ MIT OR Apache-2.0   https://github.com/astral-sh/uv
 
+追加モジュール / Add-on modules
+Convert・Load・Stem・YuE2・MiniMax3・HeartMuLa ... NumPy, python-soundfile（上記 / as above）
+Load ................... pywinrt（winrt-runtime ほか / and related packages）... MIT   https://github.com/pywinrt/pywinrt
+YuE2・MiniMax3・HeartMuLa・Stem ... uv（uv.exe）を同梱 / bundle uv.exe ... MIT OR Apache-2.0
+
+--------------------------------------------------------------------
 LGPL の部品 / LGPL components
-libsndfile（python-soundfile が同梱）... LGPL-2.1-or-later   https://github.com/libsndfile/libsndfile
-libsoxr / python-soxr .................. LGPL-2.1-or-later   https://github.com/dofuuz/python-soxr
+--------------------------------------------------------------------
+libsndfile（python-soundfile が同梱。MP3 の読み書きのため、LAME と mpg123 を含む）
+  ... LGPL-2.1-or-later   https://github.com/libsndfile/libsndfile
+  LAME ... LGPL-2.0-or-later   https://lame.sourceforge.io/
+  mpg123 ... LGPL-2.1         https://www.mpg123.de/
+libsoxr / python-soxr ... LGPL-2.1-or-later   https://github.com/dofuuz/python-soxr
+
   これらは別ファイルのライブラリ（DLL・拡張モジュール）として、インストール先のフォルダに置かれています。
   利用者は、LGPL の条件に従い、互換性のある別の版に置き換えることができます。ソースコードは上記の配布元から入手できます。
-  LGPL-2.1 の全文は同梱の LGPL-2.1.txt を参照してください。
+  LGPL-2.1 の全文は LGPL-2.1.txt を参照してください。
   These are shipped as separate library files (DLLs / extension modules) in the installation folder and may be replaced
   with compatible versions under the terms of the LGPL. Source code is available from the URLs above.
-  See the bundled LGPL-2.1.txt for the full license text.
+  See LGPL-2.1.txt for the full license text.
 
 --------------------------------------------------------------------
 同梱していないもの / Not bundled
 --------------------------------------------------------------------
 Microsoft Edge WebView2 ランタイム：Windows に入っているものを使います。
-生成エンジン ACE-Step 1.5（MIT）とそのモデル：Generation モジュールの初回セットアップで、ライセンスに同意したうえで
-利用者が配布元（GitHub・Hugging Face）からダウンロードします。Cadentia は再配布しません。
-ACE-Step 1.5 (MIT) and its models are not bundled; the user downloads them from the official sources after agreeing to the license.
+生成・分離のエンジンとモデル：各モジュールの初回セットアップで、ライセンスに同意したうえで利用者が配布元からダウンロードします。
+Cadentia は再配布しません。一覧は ENGINE_LICENSES.md を参照してください。
+Engines and models are not bundled; the user downloads them from the official sources after agreeing to their licenses.
+See ENGINE_LICENSES.md.
